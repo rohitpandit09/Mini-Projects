@@ -19,7 +19,7 @@ const App = () => {
         else{
 
           let copyTask = [...task];
-          copyTask.push({title},{note});
+          copyTask.push({title,note});
           setTask(copyTask);
           setTitle('');
           setNote('');
@@ -71,12 +71,14 @@ const App = () => {
 
           {task.map(function(elem,idx){
             return (
-              <>
-                <div id={idx} className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
-                  <h1 className='text-3xl border-b-2 p-2'>{elem.title}</h1>
-                  <p className='m-3'>{elem.note}</p>
-                </div>
-              </>
+            
+              <div id={idx} className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
+                
+                <h1 className='text-3xl border-b-2 p-2'>{elem.title}</h1>
+                <p className='m-3'>{elem.note}</p>
+                
+              </div>
+              
             )
           })}
         

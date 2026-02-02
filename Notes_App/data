@@ -1,0 +1,24 @@
+         <div  className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
+            <h1 className='text-3xl border-b-2 p-2'>Note</h1>
+            <p className='m-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque voluptatem magni assumenda nisi! Nostrum, error id</p>
+          </div>
+
+          <div  className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
+            <h1 className='text-3xl border-b-2 p-2'>Note</h1>
+            <p className='m-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque voluptatem magni assumenda nisi! Nostrum, error id</p>
+          </div>
+
+         <div  className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
+            <h1 className='text-3xl border-b-2 p-2'>Note</h1>
+            <p className='m-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque voluptatem magni assumenda nisi! Nostrum, error id</p>
+          </div>
+
+          <div  className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
+            <h1 className='text-3xl border-b-2 p-2'>Note</h1>
+            <p className='m-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque voluptatem magni assumenda nisi! Nostrum, error id</p>
+          </div>
+
+          <div  className='h-fit w-50 bg-white flex flex-col p-3 m-8 rounded-2xl'>
+            <h1 className='text-3xl border-b-2 p-2'>Note</h1>
+            <p className='m-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque voluptatem magni assumenda nisi! Nostrum, error id</p>
+          </div> 
